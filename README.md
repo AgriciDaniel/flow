@@ -6,6 +6,17 @@
   <img alt="FLOW SEO — Find, Leverage, Optimize, Win — an evidence-led SEO playbook for the AI-search era" src="assets/diagrams/flow-hero-light.png" width="900">
 </picture>
 
+<!-- partner:dataforseo start -->
+<p align="center"><br />
+  <a href="https://l.dataforseo.com/4wk8EMo"><picture>
+    <source media="(max-width: 540px)" srcset=".github/partner/dataforseo-card-phone.svg" />
+    <img src=".github/partner/dataforseo-card.svg" width="1200" alt="DataForSEO, official SEO data partner, paid partnership. The SEO data API you can use with Claude SEO. Pay as you go. Get API key." />
+  </picture></a><br />
+  <sub>Paid partnership with DataForSEO</sub>
+  <br /><sub>Using Claude SEO? <a href="https://github.com/AgriciDaniel/claude-seo/blob/main/extensions/dataforseo/README.md">DataForSEO setup guide</a></sub>
+</p>
+<!-- partner:dataforseo end -->
+
 # FLOW SEO
 
 **Find → Leverage → Optimize → Win.**
